@@ -1,0 +1,13 @@
+{
+  "cucumber.glue": [
+    "tests/features/steps/**/*.ts"
+  ],
+  "cucumber.features": [
+    "tests/features/**/*.feature"
+  ],
+  "cucumberautocomplete.steps": [
+    "tests/features/steps/**/*.ts"
+  ],
+  "cucumberautocomplete.syncfeatures": "tests/features/**/*.feature",
+  "cucumberautocomplete.strictGherkinCompletion": true
+}
